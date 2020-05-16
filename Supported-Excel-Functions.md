@@ -1,9 +1,19 @@
-**General**
+**Date and time**
 
-* NA()
-* NOW()
 * DATE(year, month, day)
+* DATEDIF(start_date, end_date, unit)
+* DATEVALUE(date_text)
+* DAY(serial_number)
+* DAYS(end_date, start_date)
+* HOUR(serial_number)
+* MINUTE(serial_number)
+* MONTH(serial_number)
+* NOW()
+* SECOND(serial_number)
 * TIME(hour, minute, second)
+* TIMEVALUE(time_text)
+* TODAY()
+* YEAR(serial_number)
 
 **Text**
 
@@ -37,7 +47,17 @@
 * XOR(logical1, logical2, ...)
 
 **Math**
+
 * Operators +, -, *, /, %, ^
 * PI()
 * SUM(number1, number2, ...)
 
+**Web**
+
+* ENCODEURL(url)
+* FILTERXML(xml, xpath)
+* WEBSERVICE(url)
+
+**Information**
+
+* NA()
