@@ -49,8 +49,29 @@
 **Math**
 
 * Operators +, -, *, /, %, ^
+* ACOS(number)
+* ACOSH(number)
+* ACOT(number)
+* ACOTH(number) 
+* ASIN(number)
+* ASINH(number)
+* ATAN(number) 
+* ATAN2(x_num, y_num)
+* ATANH(number)
+* COS(number)
+* COSH(number)
+* COT(number)
+* COTH(number)
+* CSC(number)
+* CSCH(number)
 * PI()
+* SEC(number)
+* SECH(number)
+* SIN(number)
+* SINH(number)
 * SUM(number1, number2, ...)
+* TAN(number)
+* TANH(number)
 
 **Web**
 
@@ -60,4 +81,16 @@
 
 **Information**
 
+* ISEVEN(number)
+* ISODD(number)
+* ISBLANK(value)
+* ISERR(value)
+* ISERROR(value)
+* ISLOGICAL(value)
+* ISNA(value)
+* ISNONTEXT(value)
+* ISTEXT(value)
+* ISTEXT(value)
+* N(value)
 * NA()
+* TYPE(value)
