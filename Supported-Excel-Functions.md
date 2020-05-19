@@ -100,6 +100,13 @@
 * FILTERXML(xml, xpath)
 * WEBSERVICE(url)
 
+**Lookup and Reference**
+
+* COLUMNS(array)
+* INDEX(array, row_num, [column_num])
+* LOOKUP(lookup_value, lookup_vector, [result_vector])
+* ROWS(array)
+
 **Information**
 
 * ISEVEN(number)
