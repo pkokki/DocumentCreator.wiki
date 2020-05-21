@@ -102,10 +102,15 @@
 
 **Lookup and Reference**
 
+* CHOOSE(index_num, value1, [value2], ...)
 * COLUMNS(array)
 * INDEX(array, row_num, [column_num])
+* HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup])
 * LOOKUP(lookup_value, lookup_vector, [result_vector])
+* MATCH(lookup_value, lookup_array, [match_type])
 * ROWS(array)
+* VLOOKUP (lookup_value, table_array, col_index_num, [range_lookup])
+* XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])
 
 **Information**
 
